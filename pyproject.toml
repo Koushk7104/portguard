@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "portguard"
+version = "1.0.0"
+description = "List the programs listening for connections on this computer, and alert when a new one appears."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Pilli Koushik Reddy" }]
+
+[project.scripts]
+portguard = "portguard:main"
+
+[project.urls]
+Homepage = "https://github.com/Koushk7104/portguard"
+
+[tool.setuptools]
+py-modules = ["portguard"]
